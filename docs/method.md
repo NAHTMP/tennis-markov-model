@@ -37,3 +37,9 @@ the next two points returns to deuce with probability `2pq`. Therefore:
 Combining the pre-deuce wins with the deuce path gives:
 
     P(hold) = p^4 + 4 p^4 q + 10 p^4 q^2 + 20 p^5 q^3 / (p^2 + q^2)
+
+## Reference values (from tests/test_prob_game.py)
+
+- p = 0.5  → P(hold) = 0.5
+- p = 0.6  → P(hold) ≈ 0.7357
+- p = 0.7  → P(hold) ≈ 0.9008

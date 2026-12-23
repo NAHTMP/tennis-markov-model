@@ -50,11 +50,17 @@ Runtime data (data/) is gitignored; it is not redistributed.
 - notebooks/ : cleaned Jupyter notebook with the original analysis
 - data/     : runtime output (gitignored)
 - docs/     : placeholder for figures and methodology notes
+- tests/    : unit tests for the analytic formula
 
 ## Tests / verification
 
-The scripts are syntax-checked with `python -m py_compile`. No automated
-test suite is included in this iteration.
+- `tests/test_prob_game.py` covers the analytic hold-serve formula
+  with three cases (p = 0.5 → 0.5 by symmetry; p = 0.6 → ≈0.7357;
+  p = 0.7 → ≈0.9008). Tests do not require network access or data.
+- Scripts are syntax-checked with `python -m py_compile`.
+- Run tests with:
+
+      python -B -m unittest discover -s tests -v
 
 ## License
 
